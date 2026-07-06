@@ -1,0 +1,6 @@
+{
+  "name": "NR Makeup Studio and Salon",
+  "description": "Premium ladies beauty salon and bridal makeup studio in Patna, Bihar. Expert bridal makeover, hair styling, skin care, and premium salon services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

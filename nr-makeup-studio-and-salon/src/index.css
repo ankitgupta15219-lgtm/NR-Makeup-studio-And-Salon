@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-cormorant: "Cormorant Garamond", serif;
+  
+  --color-gold-50: #fdfaf4;
+  --color-gold-100: #fbf5e6;
+  --color-gold-200: #f4e6c3;
+  --color-gold-300: #ebd39c;
+  --color-gold-400: #dfb76f;
+  --color-gold-500: #d49a43;
+  --color-gold-600: #be7e31;
+  --color-gold-700: #9d6025;
+  --color-gold-800: #7f4c21;
+  --color-gold-900: #683e1d;
+  
+  --color-blush-50: #fffbfc;
+  --color-blush-100: #fff3f6;
+  --color-blush-200: #ffe4ea;
+  --color-blush-300: #fecdd7;
+  --color-blush-400: #fda4b6;
+  --color-blush-500: #f43f6c;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #faf7f5;
+    color: #1c1917;
+  }
+}
+
+/* Custom shimmering text effect for gold brand elements */
+.text-shimmer-gold {
+  background: linear-gradient(to right, #b8860b, #e5c158, #b8860b, #dfb743, #b8860b);
+  background-size: 200% auto;
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+  animation: goldShimmer 6s linear infinite;
+}
+
+@keyframes goldShimmer {
+  0% { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+
+/* Custom glow borders and shadows for premium look */
+.shadow-luxury {
+  box-shadow: 0 10px 30px -10px rgba(184, 134, 11, 0.08);
+}
+
+.shadow-luxury-hover {
+  transition: all 0.5s ease;
+}
+.shadow-luxury-hover:hover {
+  box-shadow: 0 20px 40px -15px rgba(184, 134, 11, 0.15);
+  transform: translateY(-4px);
+}
+
+/* Hide scrollbar but keep functionality */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
